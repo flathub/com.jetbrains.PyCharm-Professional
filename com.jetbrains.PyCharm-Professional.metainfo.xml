@@ -78,6 +78,13 @@
 	</screenshots>
 	<!-- https://data.services.jetbrains.com/products/releases?code=PCP&type=release&latest=true -->
 	<releases>
+		<release version="2026.3.0.2" date="2026-11-24">
+			<url type="details">https://youtrack.jetbrains.com/articles/PY-A-233538660</url>
+			<description>
+				<p>PyCharm 2026.3.0.2 is out, fixing a security issue.</p>
+				<p>For more details, please refer to the release notes.</p>
+			</description>
+		</release>
 		<release version="2026.3.0.1" date="2026-11-19">
 			<url type="details">https://youtrack.jetbrains.com/articles/PY-A-233538653</url>
 			<description>
@@ -130,20 +137,6 @@
 					<li>Generate a new Python environment with <code>uv</code> even when <code>UV_PROJECT_ENVIRONMENT</code> is set.</li>
 					<li>See Jupyter variables again when using a remote Conda interpreter.</li>
 					<li>Let the Databricks plugin respect your proxy settings in PyCharm 2026.</li>
-				</ul>
-			</description>
-		</release>
-		<release version="2026.2.2" date="2026-09-07">
-			<url type="details">https://youtrack.jetbrains.com/articles/PY-A-233538610</url>
-			<description>
-				<ul>
-					<li>Fixed a freeze during dictionary type comparison</li>
-					<li>PyCharm now shows relevant control flow elements using sticky-lines</li>
-					<li>Proper type resolutions for <code>__slots__</code> in enums</li>
-					<li>Inlay hints for enum<code>auto()</code></li>
-					<li>Generic bounds are displayed in parameter info</li>
-					<li>Unpacking a list no longer produces<code>Any</code></li>
-					<li>Completion for <code>TypedDict</code> class parameters like<code>extra_items</code></li>
 				</ul>
 			</description>
 		</release>
