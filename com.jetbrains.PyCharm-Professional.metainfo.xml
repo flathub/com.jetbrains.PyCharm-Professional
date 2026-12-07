@@ -18,8 +18,8 @@
 		<content_attribute id="social-info">moderate</content_attribute>
 	</content_rating>
 	<branding>
-		<color scheme_preference="light" type="primary">#f0eb18</color>
-		<color scheme_preference="dark" type="primary">#00c4f4</color>
+		<color scheme_preference="light" type="primary">#0ee4e4</color>
+		<color scheme_preference="dark" type="primary">#022424</color>
 	</branding>
 	<categories>
 		<category>Development</category>
