@@ -150,22 +150,5 @@
 				<p>Oracle's fixes for CVE-2026-91403 and CVE-2026-114820 were integrated into JBR.</p>
 			</description>
 		</release>
-		<release version="2026.2.3" date="2026-09-18">
-			<url type="details">https://youtrack.jetbrains.com/articles/PY-A-233538615</url>
-			<description>
-				<p>This update fixes several type-checking false positives along with issues in Ruff, Jupyter, Databricks, and interpreter setup:</p>
-				<ul>
-					<li>Get correct type inference from Numpy-style docstrings, including favoring type annotations over docstring types and handling <code>tuple[...]</code> with three or more arguments.</li>
-					<li>Avoid false positive warnings about missing <code>str</code> or <code>repr</code> implementations for <code>IPv4Address</code>/<code>IPv6Address</code>, string literals, and <code>str</code> subtypes.</li>
-					<li>Avoid a false positive <code>Expected type 'TypedDict | None', got 'dict' instead</code> error when passing a <code>dict</code> where a <code>TypedDict | None</code> is expected.</li>
-					<li>Get better handling of <code># type: ignore</code> comments.</li>
-					<li>Avoid duplicated type checker messages for Pydantic <code>Field</code>.</li>
-					<li>Avoid a crash loop when using Ruff version 0.16.5 or later.</li>
-					<li>Generate a new Python environment with <code>uv</code> even when <code>UV_PROJECT_ENVIRONMENT</code> is set.</li>
-					<li>See Jupyter variables again when using a remote Conda interpreter.</li>
-					<li>Let the Databricks plugin respect your proxy settings in PyCharm 2026.</li>
-				</ul>
-			</description>
-		</release>
 	</releases>
 </component>
