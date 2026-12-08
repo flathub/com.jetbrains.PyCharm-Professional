@@ -80,7 +80,30 @@
 	<releases>
 		<release version="2026.3.1" date="2026-12-07">
 			<url type="details">https://youtrack.jetbrains.com/articles/PY-A-233538664</url>
-			<description></description>
+			<description>
+				<p>This release focuses on resolving type-checking regressions, improving code formatting stability, and streamlining Django and Conda workflows:</p>
+				<heading>Code insight and inspections</heading>
+				<ul>
+					<li>Suppress unresolved reference warnings cleanly without overwriting your existing suppression comments - PY-65562.</li>
+					<li>Rely on accurate typeshed stubs and type inference with restored <code>partial-stub</code> marker handling and support for <code>__getattr__()</code> in <code>__init__.pyi</code> files - PY-92668 and PY-46104.</li>
+					<li>Get reliable auto-import suggestions for functions defined in other modules and uninterrupted syntax highlighting inside <code>typing.TYPE_CHECKING</code> blocks - PY-93870 and PY-93958.</li>
+					<li>View Parameter Info directly inside type parameter lists when writing generic type hints - PY-73402.</li>
+				</ul>
+				<heading>Editing and formatting</heading>
+				<ul>
+					<li>Keep your configured visual guide column width in Python code style settings without it resetting to 88 characters - PY-94039.</li>
+					<li>Wrap long variable declarations cleanly using the new wrapping option in the Python formatter settings - PY-61724.</li>
+					<li>Add import aliases directly via the Rename refactoring and replace ellipsis bodies cleanly using standard refactorings - PY-85806 and PY-89770.</li>
+					<li>Format multiline generator expressions and ellipsis function bodies reliably without syntax or layout breaks - PY-86792 and PY-92588.</li>
+				</ul>
+				<heading>Django and interpreter management</heading>
+				<ul>
+					<li>Work seamlessly in Django projects even when the Django application is not located in the project root directory - PY-87643.</li>
+					<li>Navigate reliably in Django projects when <code>template_name</code> is defined as a variable - PY-79033.</li>
+					<li>Generate skeletons smoothly for Python 3.8 Conda interpreters without hitting <code>cancel_futures</code> errors - PY-94270.</li>
+				</ul>
+				<p>Full release notes.</p>
+			</description>
 		</release>
 		<release version="2026.3.0.2" date="2026-11-24">
 			<url type="details">https://youtrack.jetbrains.com/articles/PY-A-233538660</url>
