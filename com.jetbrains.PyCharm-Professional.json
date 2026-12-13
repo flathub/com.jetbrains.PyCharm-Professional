@@ -3,7 +3,7 @@
   "runtime": "org.freedesktop.Sdk",
   "runtime-version": "26.08",
   "sdk": "org.freedesktop.Sdk",
-  "command": "pycharm-wrapper",
+  "command": "pycharm",
   "finish-args": [
     "--device=dri",
     "--filesystem=home",
@@ -47,7 +47,6 @@
       "build-commands": [
         "cp -a pycharm-*/* ${FLATPAK_DEST}",
         "cat idea.properties >> ${FLATPAK_DEST}/bin/idea.properties",
-        "install -D -t ${FLATPAK_DEST}/bin/ pycharm-wrapper",
         "install -Dm644 -t ${FLATPAK_DEST}/share/metainfo/ ${FLATPAK_ID}.metainfo.xml",
         "install -Dm644 -t ${FLATPAK_DEST}/share/applications/ ${FLATPAK_ID}.desktop",
         "install -Dm644 -t ${FLATPAK_DEST}/share/icons/hicolor/scalable/apps/ ${FLATPAK_ID}.svg"
@@ -96,13 +95,6 @@
         {
           "type": "file",
           "path": "idea.properties"
-        },
-        {
-          "type": "script",
-          "dest-filename": "pycharm-wrapper",
-          "commands": [
-            "/app/bin/pycharm $@"
-          ]
         }
       ]
     }
