@@ -1,6 +1,6 @@
 [Desktop Entry]
 Categories=Development;IDE
-Exec=pycharm-wrapper %F
+Exec=pycharm %F
 GenericName=Python IDE with agents
 Icon=com.jetbrains.PyCharm-Professional
 Keywords=development;pycharm;ide;python;
