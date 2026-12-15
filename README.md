@@ -7,7 +7,7 @@ You only need to download sources from www.jetbrains.com/pycharm
 ## How to build PyCharm-Professional
 
 ```
-flatpak-builder --repo=repo build com.jetbrains.PyCharm-Professional.yaml --force-clean
+flatpak-builder --repo=repo build com.jetbrains.PyCharm-Professional.json --force-clean
 ```
 
 ## Add PyCharm-Professional repo to remote
