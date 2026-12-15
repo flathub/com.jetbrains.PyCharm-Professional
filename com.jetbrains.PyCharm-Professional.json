@@ -3,7 +3,7 @@
   "runtime": "org.freedesktop.Sdk",
   "runtime-version": "26.08",
   "sdk": "org.freedesktop.Sdk",
-  "command": "pycharm",
+  "command": "pycharm-wrapper",
   "finish-args": [
     "--device=dri",
     "--filesystem=home",
@@ -95,6 +95,28 @@
         {
           "type": "file",
           "path": "idea.properties"
+        }
+      ]
+    },
+    {
+      "name": "ide-flatpak-wrapper",
+      "buildsystem": "meson",
+      "config-opts": [
+        "-Deditor_binary=/app/bin/pycharm",
+        "-Deditor_title=PyCharm Professional",
+        "-Dprogram_name=pycharm-wrapper",
+        "-Dfirst_run_template=README.md",
+        "-Dflagfile_prefix=flatpak-pycharm"
+      ],
+      "sources": [
+        {
+          "type": "git",
+          "url": "https://github.com/flathub/ide-flatpak-wrapper.git",
+          "commit": "a9d22d1b36fc8bb814c77d70957715bbc5840f83"
+        },
+        {
+          "type": "file",
+          "path": "README.md"
         }
       ]
     }
